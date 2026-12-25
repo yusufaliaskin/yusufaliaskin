@@ -1,10 +1,6 @@
 {
   "days": [
     {
-      "date": "2025-12-25",
-      "count": 0
-    },
-    {
       "date": "2025-12-26",
       "count": 0
     },
@@ -1298,11 +1294,11 @@
     },
     {
       "date": "2026-11-14",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-11-15",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-11-16",
@@ -1459,6 +1455,10 @@
     {
       "date": "2026-12-24",
       "count": 0
+    },
+    {
+      "date": "2026-12-25",
+      "count": 0
     }
   ],
   "monthly": [
@@ -1508,14 +1508,14 @@
     },
     {
       "month": "2026-11",
-      "total": 25
+      "total": 23
     },
     {
       "month": "2026-12",
       "total": 7
     }
   ],
-  "total_contributions": 127,
+  "total_contributions": 125,
   "best_day": {
     "date": "2026-10-21",
     "count": 21
@@ -1526,5 +1526,5 @@
   "longest_streak": {
     "length": 4
   },
-  "updated_at": "2026-12-24T13:45:17.686Z"
+  "updated_at": "2026-12-25T13:38:51.013Z"
 }
