@@ -1,10 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-01-01",
-      "count": 0
-    },
-    {
       "date": "2026-01-02",
       "count": 0
     },
@@ -1438,19 +1434,19 @@
     },
     {
       "date": "2026-12-26",
-      "count": 5
+      "count": 0
     },
     {
       "date": "2026-12-27",
-      "count": 4
+      "count": 0
     },
     {
       "date": "2026-12-28",
-      "count": 7
+      "count": 0
     },
     {
       "date": "2026-12-29",
-      "count": 6
+      "count": 0
     },
     {
       "date": "2026-12-30",
@@ -1458,6 +1454,10 @@
     },
     {
       "date": "2026-12-31",
+      "count": 0
+    },
+    {
+      "date": "2027-01-01",
       "count": 0
     }
   ],
@@ -1508,10 +1508,14 @@
     },
     {
       "month": "2026-12",
-      "total": 29
+      "total": 7
+    },
+    {
+      "month": "2027-01",
+      "total": 0
     }
   ],
-  "total_contributions": 147,
+  "total_contributions": 125,
   "best_day": {
     "date": "2026-10-21",
     "count": 21
@@ -1522,5 +1526,5 @@
   "longest_streak": {
     "length": 4
   },
-  "updated_at": "2026-12-31T14:25:34.950Z"
+  "updated_at": "2027-01-01T14:53:29.187Z"
 }
